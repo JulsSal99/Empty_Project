@@ -1,8 +1,8 @@
 # Node modules
-# node_modules/  Non serve qui. questo è un branch per la pubblicazione della cartella dist
+node_modules/
 
 # Build output
-# dist/  Non serve qui. questo è un branch per la pubblicazione della cartella dist
+dist/
 
 # Logs
 npm-debug.log*
