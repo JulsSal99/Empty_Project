@@ -1,8 +1,10 @@
 # Node modules
 node_modules/
+# potresti vederli nella cartella. Non sono pubblicati. Vengono dall'altro branch di compilazione
 
 # Build output
-dist/
+dist/ 
+# potresti vederli nella cartella. Non sono pubblicati. Vengono dall'altro branch di compilazione
 
 # Logs
 npm-debug.log*
